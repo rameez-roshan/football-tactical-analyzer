@@ -1,0 +1,9 @@
+pandas>=2.0
+matplotlib>=3.7
+mplsoccer>=1.2
+pytest>=7.0
+# Week 4 (video):
+moviepy>=1.0.3
+pyttsx3>=2.90
+# Optional (Week 3 LLM advisor):
+# anthropic

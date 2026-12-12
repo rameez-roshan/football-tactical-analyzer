@@ -1,0 +1,31 @@
+{
+  "match": {
+    "loser": "Rovers",
+    "winner": "United"
+  },
+  "turning_point": {
+    "window": [
+      25,
+      40
+    ],
+    "swing": 0.55,
+    "winner_xg_in_window": 0.15,
+    "loser_xg_in_window": 0.0,
+    "winner_shots_in_window": 2,
+    "loser_turnovers_def_third": 1
+  },
+  "reasons_lost": [
+    "United created far better chances (xG 2.41 vs 1.1).",
+    "Too little attacking output to stay in the game."
+  ],
+  "improvements": [
+    "Compact the block and protect the box; force shots from outside the area.",
+    "Keep a counter-attacking outlet so the opponent cannot commit everyone forward."
+  ],
+  "next_opponent_plan": [
+    "Opponent style: high press, wide overloads.",
+    "Exploit: space behind full-backs.",
+    "Exploit: slow centre-back pairing.",
+    "Neutralise: fast wingers."
+  ]
+}
